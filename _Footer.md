@@ -10,3 +10,7 @@
 # BaseRecyclerViewAdapterHelper
 ## https://github.com/CymChad/BaseRecyclerViewAdapterHelper
 ## 一个功能比较完善的RecyclerAdapter框架，能节省大量代码
+
+# DiffUtil
+## https://juejin.im/post/5995ba616fb9a024747ed8e8?utm_source=gold_browser_extension
+## RecyleView数据对比工具，加快列表刷新速度
